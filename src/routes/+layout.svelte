@@ -2,6 +2,7 @@
 	import './layout.css';
     import favicon from '#lib/assets/favicon.svg';
 	import type { LayoutProps } from './$types';
+    import Lights from "#lib/components/Lights.svelte";
 
 	let { children }: LayoutProps = $props();
 </script>
@@ -18,6 +19,8 @@
 <svelte:body></svelte:body>
 
 <div>
+    <Lights></Lights>
+
     <div id="content-container" class="m-16">
         {@render children()}
     </div>

@@ -2,7 +2,8 @@
 
 body {
     color: #ffbfe1;
-    background-image: url("src/assets/images/background.png");
+    background-color: #010101;
+    background-image: url("src/lib/assets/images/background.png");
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;

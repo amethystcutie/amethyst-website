@@ -1,6 +1,6 @@
-<h1 class="font-header text-3xl">hi visitor</h1>
+<h1 class="font-header text-3xl">haiii</h1>
 
-<p>i am amethyst (or ame) this is my beutiful webbed site. i postign all things i make here and also hosting servers things</p>
+<p>im amethyst (or ame) wleocme to my blanket fortress!! ^w^ this is a cozy space where ill post all things i make &lt;3</p>
 
 <br><br><br>
 
