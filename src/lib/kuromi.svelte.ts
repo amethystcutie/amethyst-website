@@ -1,7 +1,9 @@
+import {browser} from "$app/env";
+
 const storageKey = "kuromi-enabled"
 
 const readState = () => {
-    if (localStorage) {
+    if (browser) {
         const saved = localStorage.getItem(storageKey)
         return saved === null ? true : saved === 'true';
     }
