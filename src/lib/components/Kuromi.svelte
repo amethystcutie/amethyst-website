@@ -10,6 +10,7 @@
     import {kuromiState} from "#lib/kuromi.svelte.ts";
     import squeakSound from "#lib/assets/squeak.ogg"
     import {randomRange} from "#lib/util.ts";
+    import kuromiImage from "#lib/assets/images/kuromi.png";
 
     const engine = Engine.create();
 
@@ -148,5 +149,5 @@
 <div bind:this={kuromi}
      class:hidden={!kuromiState.active}
      class="z-20 fixed top-0 left-0 h-48 cursor-grab select-none will-change-transform translate-0 active:cursor-grabbing">
-    <img src="src/lib/assets/images/kuromi.png" class="w-full h-full" alt="kuromi" draggable="false">
+    <img src={kuromiImage} class="w-full h-full" alt="kuromi" draggable="false">
 </div>
