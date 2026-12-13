@@ -3,13 +3,25 @@
 body {
     color: #ffbfe1;
     background-color: #010101;
-    background-image: url("src/lib/assets/images/background.png");
+    background-image: url("../../lib/assets/images/background.png");
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
     font-family: 'Lexend', sans-serif;
+
+    position: fixed;
+    width: 100vw;
+    height: 100vh;
+    margin: 0;
+    margin-top: 2rem;
 }
 
 @utility font-header {
     font-family: "Josefin Sans", sans-serif;
+}
+
+@utility font-cute {
+    font-family: "Cherry Bomb One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
 }

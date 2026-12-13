@@ -41,6 +41,8 @@
   $offset-y: 15px;
 
   .lights {
+    position: fixed;
+    top: 0;
     overflow: hidden;
     pointer-events: none;
     padding: 1rem 0 5rem 0;
