@@ -110,7 +110,7 @@
                         scaleY = 1 - impact;
                     }
 
-                    squeak.playbackRate = randomRange(0.75, 1.3);
+                    squeak.playbackRate = randomRange(0.75, 1.0);
                     squeak.currentTime = 0;
                     squeak.play();
                 }

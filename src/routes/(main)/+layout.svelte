@@ -26,10 +26,13 @@
 
     <Lights></Lights>
 
-    <div class="flex flex-row h-full">
-        <Nav></Nav>
+    <div class="flex flex-row h-full ">
 
-        <div id="content-container" class="m-16 ml-0 overflow-y-scroll scroll-auto">
+        <div class="flex -mr-8">
+            <Nav></Nav>
+        </div>
+
+        <div id="content-container" class="scrollbar-thumb-amber-200 pr-8 mr-8 scrollbar-track-transparent  m-16 ml-8 overflow-y-scroll scroll-auto">
             {@render children()}
         </div>
     </div>
