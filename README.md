@@ -1,5 +1,6 @@
 # amethyst.gay
 my website!
+<img width="768" height="624" alt="image" src="https://github.com/user-attachments/assets/2eb83fbf-a5ff-446f-afbb-76a4f2533fc5" />
 
 currently hosted on [cloudflare workers](https://amethyst-website.amethystcutie.workers.dev/) i will update my amethyst.gay domain to point to it soon as it currently has an old version of my website
 
