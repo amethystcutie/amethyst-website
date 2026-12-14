@@ -18,9 +18,9 @@
     }
 </script>
 
-<div class="h-full p-8 py-16 flex">
-    <nav aria-label="Main navigation" class="flex flex-col h-full items-end">
-        <ul class="p-8">
+<div class="h-full p-8 -mr-16 flex">
+    <nav aria-label="Main navigation" class="p-8 flex flex-col h-full min-w-48 items-start">
+        <ul class="pt-8">
             {#each links as link}
                 {@const active = isActive(link.route, page.url.pathname)}
                 <li>
@@ -39,7 +39,7 @@
             {/each}
         </ul>
 
-        <label class="mt-auto self-end relative inline-flex items-center cursor-pointer text-gray-900 gap-3">
+        <label class="mt-auto relative inline-flex items-center cursor-pointer text-gray-900 gap-3">
             <input type="checkbox" class="sr-only peer" checked={kuromiState.active} onchange={(e) => setKuromiActive(e.currentTarget.checked)} />
             <div class="w-12 h-7 bg-stone-800 rounded-full peer peer-checked:bg-violet-400 transition-colors duration-200"></div>
             <span class="dot absolute left-1 top-1 w-5 h-5 bg-white rounded-full transition-transform duration-200 ease-in-out peer-checked:translate-x-5"></span>
