@@ -1,5 +1,6 @@
 <script lang="ts">
     import {setKuromiActive, kuromiState} from "#lib/kuromi.svelte.ts";
+    import { page } from "$app/state";
 
     type Link = { name: string, route: string }
 
@@ -10,12 +11,32 @@
         { name: "Videos", route: "/videos" },
         { name: "Gallery", route: "/gallery" },
     ]
+
+    const isActive = (route: string, pathname: string): boolean => {
+        if (route === "/") return pathname === "/";
+        return pathname === route || pathname.startsWith(`${route}/`);
+    }
 </script>
 
 <div class="h-full p-8 py-16 flex">
-    <nav class="flex flex-col h-full items-end">
+    <nav aria-label="Main navigation" class="flex flex-col h-full items-end">
         <ul class="p-8">
-            <li></li>
+            {#each links as link}
+                {@const active = isActive(link.route, page.url.pathname)}
+                <li>
+                    <a
+                        href={link.route}
+                        aria-label={link.name}
+                        aria-current={active ? "page" : undefined}
+                        class={["text-lg transition-colors duration-150",
+                        active
+                            ? "font-bold text-pink-300 underline underline-offset-4"
+                            : "text-stone-300 hover:text-white"]}
+                    >
+                        {link.name}
+                    </a>
+                </li>
+            {/each}
         </ul>
 
         <label class="mt-auto self-end relative inline-flex items-center cursor-pointer text-gray-900 gap-3">

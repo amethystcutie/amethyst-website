@@ -9,6 +9,18 @@
     {
       "name": "localhost:5173",
       "url": "http://localhost:5173/"
+    },
+    {
+      "name": "localhost:5173/about",
+      "url": "http://localhost:5173/about"
+    },
+    {
+      "name": "localhost:5173/games",
+      "url": "http://localhost:5173/games"
+    },
+    {
+      "name": "localhost:5173/videos",
+      "url": "http://localhost:5173/videos"
     }
   ]
 }]]></component>
