@@ -21,6 +21,10 @@
     {
       "name": "localhost:5173/videos",
       "url": "http://localhost:5173/videos"
+    },
+    {
+      "name": "localhost:5173/gallery",
+      "url": "http://localhost:5173/gallery"
     }
   ]
 }]]></component>
