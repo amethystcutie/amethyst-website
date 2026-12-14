@@ -1,54 +1,15 @@
-# sv
+# amethyst.gay
+my website!
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+currently hosted on [cloudflare workers](https://amethyst-website.amethystcutie.workers.dev/) i will update my amethyst.gay domain to point to it soon as it currently has an old version of my website
 
-## Creating a project
+current features:
+- navigation bar
+- responsive on mobile
+- kuromi that bounces and squeaks
+- you can drag kuromi with the mouse
+- animated fairy lights using only css!
+- a showcase of my games
+- a gallery of some silly images ive made
+- a unique cozy style ive never seen anyone else do before
 
-If you're seeing this, you've probably already done this step. Congrats!
-
-```sh
-# create a new project
-npx sv create my-app
-```
-
-To recreate this project with the same configuration:
-
-```sh
-# recreate this project
-bun x sv@1.9.0 create --template minimal --types ts --add tailwindcss="plugins:none" mdsvex="plugins:anchors,code-blocks,external-links,figures,page-data,toc,emoji,tabs,references,link-check,embeds,elements,callouts" sveltekit-adapter="adapter:cloudflare+cfTarget:workers" --install bun amethyst-website
-```
-
-## Adding features
-
-Add features to your project with `sv add`:
-
-```sh
-npx sv add
-```
-
-For example, to add Tailwind CSS:
-
-```sh
-npx sv add tailwindcss
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
-npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
