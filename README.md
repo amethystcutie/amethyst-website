@@ -16,4 +16,4 @@ current features:
 
 the code for this website is mit licensed 
 
-aaah i love women jgbngjrfkgbnj
+aaah i love women and yuri 
