@@ -75,7 +75,23 @@
         });
 
         mouse.element.removeEventListener("wheel", (mouse as any).mousewheel);
+        mouse.element.removeEventListener("touchstart", mouse.mousedown);
+        mouse.element.removeEventListener("touchmove", mouse.mousemove);
+        mouse.element.removeEventListener("touchend", mouse.mouseup);
 
+        kuromi.addEventListener("touchstart", (e: TouchEvent) => {
+            (mouse as any).mousedown(e);
+        }, {passive: false});
+
+
+        kuromi.addEventListener("touchmove", (e: TouchEvent) => {
+            (mouse as any).mousemove(e);
+        }, {passive: false});
+
+
+        kuromi.addEventListener("touchend", (e: TouchEvent) => {
+            (mouse as any).mouseup(e);
+        }, {passive: false});
         const unleashKuromi = () => {
             (mouseConstraint as any).body = null;
             mouseConstraint.constraint.bodyB = null;
