@@ -12,6 +12,11 @@
     there's not much here right now but you can play with kuromi!
     <br>
     drag her around with your mouse, or throw her at the walls!
+
+    <br> <br> <br>
+    this website is originally made for Terra and the source code licensed MIT.
+    <br>
+    made with 🩷 and 🍪
 </p>
 <br><br>
 
