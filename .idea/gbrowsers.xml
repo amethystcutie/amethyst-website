@@ -25,6 +25,10 @@
     {
       "name": "localhost:5173/gallery",
       "url": "http://localhost:5173/gallery"
+    },
+    {
+      "name": "Egg Hunt by eepy girl games",
+      "url": "https://amethystcutie.itch.io/egg-hunt"
     }
   ]
 }]]></component>
